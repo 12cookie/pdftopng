@@ -1,0 +1,13 @@
+[package]
+name = "pdftopng"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+pdfium-render = "0.9"
+image = "0.24"
+base64 = "0.22"
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+num_cpus = "1.0"
